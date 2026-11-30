@@ -2,7 +2,7 @@
 title: "Unit 02: Data Structures"
 weight: 10
 bookFlatSection: false 
-# bookCollapseSection: true 
+bookCollapseSection: true 
 # draft: true
 ---
 
