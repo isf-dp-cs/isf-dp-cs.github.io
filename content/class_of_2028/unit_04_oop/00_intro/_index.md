@@ -31,6 +31,7 @@ This lab introduces object oriented programming (OOP).
 | **Public Attribute** | Accessible to any code in program.  |
 | **Accessor methods** | Aka **Getters**. Methods that are used to return the private attributes.  |
 | **Mutator methods** | Aka **Setters**. Methods that are used to update the private attributes.  |
+| **Static Attributes/Methods** | Attributes or methods that belong to the class, not the individual objects. |
 
 ---
 
@@ -158,14 +159,63 @@ A typical Paper 2 question is to sort or search using objects. It requires you t
 
 ---
 
-# [3] Create your Own Class 
+# [3] BankAccount Class 
 
-✏️ **Sketch the UML for a class of your choosing.** Try to model something in real life. It must have:
-- 3 private attributes 
-- all assessors
-- all mutators
+This is the UML for a `BankAccount`. 
 
-💻 **Create a new file and construct code the class.** 
+{{< mermaid >}}
+
+classDiagram
+    class BankAccount {
+        + interest_rate: float$
+        - name: str
+        - balance: float
+        - account_number: int
+        - pin_number: str
+        + _ _ init_ _(str)
+        + _ _ str_ _() str
+        + get_name() str
+        + get_account_number() str
+        + get_balance() float
+        + set_name(name: str) None
+        + deposit(value: float) None
+        + withdraw(value: float) bool
+        + apply_interest() None
+    }
+{{< /mermaid >}}
+
+## Static Attribute
+
+**<u>`interest_rate`</u> is a static attribute. It belongs to the class, not the individual object.** They are shared across all objects of the class. It is used to ensure all bank accounts have the same interest rate.
+
+To define a static attribute, it goes above the constructor. 
+
+```python
+class BankAccount:
+    # Class (static) attribute shared by all instances
+    interest_rate = 0.05
+```
+
+To use static attribute/methods:
+```python
+# using a static variable
+BankAccount.__interest_rate = 0.05
+print(BankAccount.__interest_rate)
+```
+
+## Construct
+
+💻  **Create a new file `bank_account.py` and construct code for the BankAccount class from the UML.** 
+- Consider, how should the `pin_number` be implemented into the methods? How is it used in real life? 
+
+
+💻 **Test your finished Bank by completing the following steps!** Print after each step.
+
+- Create 10 bank accounts using a loop 
+    - the `name` should be `Account X` with X being a number from 1-10
+- Deposit a different random amount into each account
+- Apply interest to each account 
+- Withdraw 10% of each account's balance from their account
 
 ---
 
