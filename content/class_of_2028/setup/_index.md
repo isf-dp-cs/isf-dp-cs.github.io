@@ -1,6 +1,6 @@
 ---
 title: "Set up"
-weight: 40
+weight: 90
 # bookFlatSection: false 
 bookCollapseSection: true 
 # draft: true
