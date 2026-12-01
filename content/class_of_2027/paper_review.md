@@ -11,13 +11,13 @@ draft: false
 - create flash cards for the vocabulary
 - re-do the questions from your previous summatives
 - re-do the questions from the previous practice test 
-- re-do the [intro quizzes](https://docs.google.com/presentation/d/1_BBtil2oZq7xZOhnts3uXBCrZmmdaV_pJ3d0ACT4JW4/edit)
+- re-do the [intro quizzes](https://docs.google.com/presentation/d/1J3lvZmKEckOHwDu49L2bjtEJawEr5fnfeg0Hb3N_dnw/edit?usp=sharing)
 - review the [Summative Tips Document](https://docs.google.com/document/d/17d-3OemFpOZ9m083nm-FPLA6xUdWmzrfumSWKpKCxHU/edit?usp=sharing)
 - CodeHs Exercises
 - InThinking Worksheets
 - Hachette Textbook (Review Questions & Exam Practice Questions) | Answers are [here](https://drive.google.com/drive/folders/1-4x9_fYH2rnm8LTWsh6PQlUmQUzTIJDj)
 
-
+<!-- 
 **Mock Spring 2026**
 
 SL
@@ -42,10 +42,38 @@ HL
     - B2 Programming
     - B3 Object-oriented programming
     - B4 Abstract data types
-        - except for B4.1.4 & B4.1. 6
+        - except for B4.1.4 & B4.1. 6 -->
 
 
+---
 
+## Whats on the G12 Mocks 
+
+***SL Paper 1 (75m, 50 marks)***
+
+    - A1.2 Data representation and computer logic
+    - A2.4.4 Describe the process of encryption and digital certificates
+    - A3 Databases
+    - A4 Machine Learning
+    - Case Study
+
+***SL Paper 2 (75, 50 marks)*** 
+
+    - Theme B *(whole thing)*
+ 
+    
+***HL Paper 1 (2 hrs, 80 marks)***
+
+    - A1.2 Data representation and computer logic
+    - A1.4 Translation
+    - A2.4.4 Describe the process of encryption and digital certificates
+    - A3 Databases
+    - A4 Machine Learning
+    - Case Study
+
+***HL Paper 2 (2 hrs, 80 marks)***
+
+    - Theme B *(whole thing)*
 
 
 
@@ -54,7 +82,7 @@ HL
 > Here are EVEN MORE example questions.
 
 
-## Paper 1 (Theme A: Concepts of Computer Science)
+## Paper 1 Practice Questions (Theme A: Concepts of Computer Science)
 
 ### [A1.2 Data representation and computer logic]
 
