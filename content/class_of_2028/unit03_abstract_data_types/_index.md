@@ -2,7 +2,7 @@
 title: "Unit 03: ADTs (HL)"
 weight: 30
 # bookFlatSection: false 
-bookCollapseSection: true 
+# bookCollapseSection: true 
 # draft: true
 # headless: true
 
