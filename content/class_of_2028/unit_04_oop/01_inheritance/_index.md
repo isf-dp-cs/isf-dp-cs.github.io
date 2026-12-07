@@ -86,7 +86,7 @@ isinstance(d, Animal)                   # Returns True
 
 {{< code-action "Clone your repo in the correct folder." >}} Be sure to replace `yourgithubusername` with your actual username. 
 ```shell
-cd ~/desktop/dpcs/unit03_oop
+cd ~/desktop/dpcs/unit04_oop
 git clone https://github.com/isf-dp-cs/lab_inheritance_yourgithubusername
 ```
 
