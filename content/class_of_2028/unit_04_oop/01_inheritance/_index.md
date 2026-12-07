@@ -47,13 +47,12 @@ class Animal:                           # Define Superclass
 
 class Cat(Animal):                              # Define Subclass
     def __init__(self, name, color):
-        self.__name = name
+        super().__init__(name)
         self.__color = color
 
 class Dog(Animal):                      # Define Subclass
     def __init__(self, name, breed):
         super().__init__(name)          # Invoke superclass's constructor
-
         self.__breed = breed
 
     def speak(self):
@@ -72,7 +71,7 @@ c = Cat('George')
 c.speak()                               # "George says hi!"
 isinstance(c, Cat)                      # Returns True
 isinstance(c, Dog)                      # Returns False
-isinstance(d, Animal)                   # Returns True
+isinstance(c, Animal)                   # Returns True
 
 d = Dog('Starr', 'Poodle')
 d.speak()                               # "Starr says hi! *bark bark*"
