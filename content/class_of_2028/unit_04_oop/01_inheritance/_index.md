@@ -2,18 +2,23 @@
 title: "01. Inheritance" 
 bookFlatSection: false
 weight: 50
-draft: true
+# draft: true
 ---
 
 # Inheritance
 
-In this lab you will learn inheritance and create an OOP representation of an Event Management system. 
+In this lab you will learn inheritance and create an OOP representation of an Events 
 
 ---
 
-## Syllabus Topics [HL]
-- **B3.2.1** Explain and apply the concept of inheritance in OOP to promote code reusability.
+## Syllabus Topics
 
+- SL
+    - **3.1.1** Evaluate the fundamentals of OOP.
+        - Model real-world entities using OOP concepts: classes, objects, inheritance, encapsulation, polymorphism
+- HL
+    - **B3.2.1** Explain and apply the concept of inheritance in OOP to promote code reusability.
+    - **B3.2.2** Construct code to model polymorphism and its various forms, such as method overriding.
 
 ## Key Vocabulary
 
@@ -24,6 +29,7 @@ In this lab you will learn inheritance and create an OOP representation of an Ev
 | **Subclass / Child class** | The class that inherits attributes/methods from the superclass/parent class, and then extends it. | 
 | **super()** | Refers to the superclass/parent class of the current class. This allows you to extend or override superclass methods, while invoking the superclass's functionality. | 
 | **Override** | Changing how a method behaves, based on which kind of object it is called on. | 
+| **Polymorphism** | When the same method behaves differently depending on the type of object it's working with.|
 
 ---
 
@@ -74,10 +80,27 @@ isinstance(d, Dog)                      # Returns True
 isinstance(d, Animal)                   # Returns True
 ```
 
+---
+
+# [0] Set up
+
+{{< code-action "Clone your repo in the correct folder." >}} Be sure to replace `yourgithubusername` with your actual username. 
+```shell
+cd ~/desktop/dpcs/unit03_oop
+git clone https://github.com/isf-dp-cs/lab_inheritance_yourgithubusername
+```
+
+{{< code-action "In the Terminal, type the following command to open the lab folder." >}}
+```shell
+cd lab_inheritance_yourgithubusername
+```
+
+
 
 ---
 
-# [0] Class Relationships
+
+# [1] UML Class Relationships
 
 In this lab, you will implement multiple classes for a Event Management System.
 - `Event()`
@@ -122,109 +145,38 @@ classDiagram
         - away_team: str
         + \_\_init__(name, date, max_attendees, sport, home_team, away_team)
         + \_\_str__()
-        + register_attendee(): int
-    }
-
-    class Wedding {
-        - venue: str
-        - num_vegetarians: int
-        - num_omnivores: int
-        + \_\_init__(name, date, max_attendees, venue)
-        + \_\_str__()
-        + get_venue()
-        + register_attendee(diet)
+        + register_attendee() int
     }
 
     Event <|-- Concert: is a
     Event <|-- Sport: is a
-    Event <|-- Wedding: is a
 {{< /mermaid >}}
 
-
-
 ---
 
-# [1] Set up
 
-{{< code-action "Clone your repo in the correct folder." >}} Be sure to replace `yourgithubusername` with your actual username. 
-```shell
-cd ~/desktop/dpcs/unit03_oop
-git clone https://github.com/isf-dp-cs/lab_inheritance_yourgithubusername
-```
+# [2] Construct the Classes
 
-{{< code-action "In the Terminal, type the following command to open the lab folder." >}}
-```shell
-cd lab_inheritance_yourgithubusername
-```
+Construct each method and ensure you properly reference the UML for the attributes and methods.
 
-{{< code-action "Enter the Poetry Shell to start the lab." >}} As a reminder, we will run this command at the start of each lab, but only when we are inside a lab folder.
-```shell
-poetry shell
-```
+💻 **Construct the `Event` superclass.** 
 
-{{< aside "Exiting the poetry shell" >}}
-When you want to exit the shell, you can type `exit` or `^D`
-{{< /aside >}}
+💻 **Construct the `Concert` subclass.**
+- `register_attendee(is_vip)` 
+    - which superclass method should it invoke?
+    - which unique attribute should it effect?
+
+💻  **Construct the `Sport` subclass.** 
+- `register_attendee()` - should return the current static `seat_number` and increase the static variable `seat_number`
 
 
----
-
-# [2] Test the Superclass and a Subclass
-
-💻 **Test the `Event` superclass.** 
-
-💻 **Test the `Concert` subclass.**
-- understand how `super()` works.
-- test the superclass methods on a `Concert` object
-
-
----
-
-# [3] Implement the UML
-
-💻 **Only parts of the UML diagram are constructed. It is up to you to construct the following classes.** Refer to the full UML diagram in `Class Relationships` to ensure it is implemented as planned.
-
-1️⃣ **`Sport(Event)`**
-- `register_attendee()` - should return the `seat_number` and increase the static variable `seat_number`
-
-
-{{< mermaid >}}
-classDiagram
-
-    class Sport {
-        + seat_number: int$
-        - sport: str
-        - home_team: str
-        - away_team: str
-        + \_\_init__(name, date, max_attendees, sport, home_team, away_team)
-        + \_\_str__()
-        + register_attendee(): int
-    }
-
-{{< /mermaid >}}
-
-2️⃣ **`Wedding(Event)`**
-- `register_attendee()` - should increase `num_vegetarians` or `num_omnivores` based on its parameter `diet`
-
-
-{{< mermaid >}}
-classDiagram
-    class Wedding {
-        - venue: str
-        - num_vegetarians: int
-        - num_omnivores: int
-        + \_\_init__(name, date, max_attendees, venue)
-        + \_\_str__()
-        + get_venue()
-        + register_attendee(diet)
-    }
-   {{< /mermaid >}}
+✅ **Test each class and ensure all methods work as expected.**
 
 
 
 ---
 
-# [4] Deliverables
+# [3] Deliverables
 
 
 {{< deliverables "Once you finish the lab, be sure to complete these two steps:" >}}
