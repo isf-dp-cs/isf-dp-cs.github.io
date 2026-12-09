@@ -3,18 +3,14 @@ title: "02. Aggregation"
 bookFlatSection: false
 weight: 30
 # bookCollapseSection: true
-draft: true
+# draft: true
 ---
 
 # Aggregation
 
-This lab introduces the ideas of operator overloading and aggregation.
+This lab introduces the ideas aggregation and operator overloading.
 
 ---
-
-## Syllabus Topics [SL]
-- **B3.1.2** Construct a design of classes, their methods and behaviour.
-- **B3.1.4** Construct code to define classes and instantiate objects.
 
 ## Syllabus Topics [HL]
 - **B3.2.2** Construct code to model polymorphism and its various forms, such as method overriding.
@@ -54,9 +50,9 @@ classDiagram
 
 
     class Deck {
-        - __cards: List~Card~
+        - __cards: [] Card
         + \_\_init__()
-        + get_cards() List~Card~
+        + get_cards() [] Card
         + deal_card() Card
         + shuffle_deck() None
         + add_card(Card) None
@@ -64,10 +60,10 @@ classDiagram
 
 
     class Hand {
-        - __cards: List~Card~
+        - __cards: [] Card
         - __owner: str
         + \_\_str__() str
-        + get_cards() List~Card~
+        + get_cards() [] Card
         + add_card(Card) None
         + count_rank() int
         + sort_hand() None
@@ -75,21 +71,23 @@ classDiagram
         + \_\_eq__(Hand) bool
     }
 
-    Card --o Hand : has
-    Card --o Deck : has
+    Card --o Hand
+    Card --o Deck
 
 {{< /mermaid >}}
 
 <--->
 
-In this lab, you will make a simple version of Blackjack. For this, we use multiple classes. 
+In this lab, you will the foundation of many card games. For this, we use multiple classes. 
 - `Card()`
 - `Deck()`
 - `Hand()`
 
 📖 **Here is the UML diagram for the class relationships.** The unfilled diamonds represent an `aggregation` relationship.
--  A `Deck` contains `Cards`, but `Cards` exist if the `Deck` is destroyed. 
-- A `Hand` also contains `Cards`, but `Cards` exist if the `Hand` does not. 
+-  A `Deck` is an aggregate of many `Cards`, but `Cards` exist if the `Deck` is destroyed. 
+- A `Hand` is an aggregate of many  `Cards`, but `Cards` exist if the `Hand` does not. 
+
+
 
 
 
@@ -251,7 +249,7 @@ classDiagram
 
 ---
 
-# [6] Deliverables
+# [5] Deliverables
 
 
 {{< deliverables "Once you finish the lab, be sure to complete these two steps:" >}}
