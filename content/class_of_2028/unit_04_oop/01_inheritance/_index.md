@@ -1,7 +1,7 @@
 ---
 title: "01. Inheritance" 
 bookFlatSection: false
-weight: 50
+weight: 20
 # draft: true
 ---
 
@@ -11,14 +11,14 @@ In this lab you will learn inheritance and create an OOP representation of an Ev
 
 ---
 
-## Syllabus Topics
 
-- SL
-    - **3.1.1** Evaluate the fundamentals of OOP.
-        - Model real-world entities using OOP concepts: classes, objects, inheritance, encapsulation, polymorphism
-- HL
-    - **B3.2.1** Explain and apply the concept of inheritance in OOP to promote code reusability.
-    - **B3.2.2** Construct code to model polymorphism and its various forms, such as method overriding.
+## Syllabus Topics [SL]
+- **3.1.1** Evaluate the fundamentals of OOP.
+    - Model real-world entities using OOP concepts: classes, objects, inheritance, encapsulation, polymorphism- **B3.1.4** Construct code to define classes and instantiate objects.
+
+## Syllabus Topics [HL]
+- **B3.2.1** Explain and apply the concept of inheritance in OOP to promote code reusability.
+- **B3.2.2** Construct code to model polymorphism and its various forms, such as method overriding.
 
 ## Key Vocabulary
 
@@ -168,8 +168,27 @@ Construct each method and ensure you properly reference the UML for the attribut
 💻  **Construct the `Sport` subclass.** 
 - `register_attendee()` - should return the current static `seat_number` and increase the static variable `seat_number`
 
+{{< expand "Static variable Example" >}}
+
+```python
+class Sport(Event):
+    seat_number = 0                     # initialize static attribute
+
+    def __init__(self, name):
+        super().__init__(name)
+
+    def register_attendee(self):
+        super().register_attendee()     # call's the Event method register attendee()
+        Sport.seat_number += 1          # increases the static attribute
+        return Sport.seat_number
+```
+
+{{< /expand >}}
+
+
 
 ✅ **Test each class and ensure all methods work as expected.**
+
 
 
 
