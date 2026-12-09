@@ -12,12 +12,7 @@ This lab introduces the ideas of composition.
 
 ---
 
-## Syllabus Topics [SL]
-- **B3.1.2** Construct a design of classes, their methods and behaviour.
-- **B3.1.4** Construct code to define classes and instantiate objects.
-
 ## Syllabus Topics [HL]
-- **B3.2.2** Construct code to model polymorphism and its various forms, such as method overriding.
 - **B3.2.4** Explain the role of composition and aggregation in class relationships.
 
 
@@ -26,8 +21,6 @@ This lab introduces the ideas of composition.
 | Word | Definition |
 | :--- | :--- |
 | **Composition** | One object is composed of one or more objects, and the composed objects cannot exist without the container object .|
-| **Operator Overloading** | When an operator like `+` `<` `>=` behaves differently based on the types of objects it's operating on. This is an example of polymorphism. |
-
 
 
 ---
@@ -44,7 +37,6 @@ git clone https://github.com/isf-dp-cs/lab_composition_yourgithubusername
 ```shell
 cd lab_composition_yourgithubusername
 ```
-
 
 ---
 
