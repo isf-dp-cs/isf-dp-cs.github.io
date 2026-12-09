@@ -166,9 +166,9 @@ Construct each method and ensure you properly reference the UML for the attribut
     - which unique attribute should it effect?
 
 💻  **Construct the `Sport` subclass.** 
-- `register_attendee()` - should return the current static `seat_number` and increase the static attribute `seat_number`
+- `register_attendee()` - should return the current static `seat_number` and increase the static variable `seat_number`
 
-{{< expand "Static Attribute Example" >}}
+{{< expand "Static variable Example" >}}
 
 ```python
 class Sport(Event):
