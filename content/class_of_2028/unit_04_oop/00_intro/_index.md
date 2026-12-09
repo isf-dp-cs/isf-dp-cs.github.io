@@ -1,7 +1,7 @@
 ---
 title: "00. Intro" 
 bookFlatSection: false
-weight: 1
+weight: 10
 # bookCollapseSection: true
 # draft: true
 ---
