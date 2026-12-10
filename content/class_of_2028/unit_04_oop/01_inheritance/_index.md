@@ -67,7 +67,7 @@ a = Animal('Ringo')
 a.speak()                               # "Ringo says hi!"
 isinstance(a, Animal)                   # Returns True
 
-c = Cat('George')
+c = Cat('George', 'red')
 c.speak()                               # "George says hi!"
 isinstance(c, Cat)                      # Returns True
 isinstance(c, Dog)                      # Returns False
