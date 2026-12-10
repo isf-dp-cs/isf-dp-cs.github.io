@@ -224,7 +224,7 @@ classDiagram
 
 
 💻 **In `hand.py`, construct each method and test it at the bottom of the file.** Read the docstrings to ensure the method works as expected. 
-- `add_card()` - returns the last card in cards attribute. If no card exists, return None
+- `add_card()` - Adds a new Card to `cards` attribute
 - `count_rank()` - returns the sum of the rank's of the Cards in the hand
 - `sort_hand()` - sorts the cards in order of rank in ascending order
 - `__gt__()` - compares the rank of itself and another hand
