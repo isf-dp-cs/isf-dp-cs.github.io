@@ -82,7 +82,7 @@ classDiagram
 
 In games, the different actions are decomposed into different methods. Then, there is a driver method like `play()` that is responsible for the game logic and serves as the main loop. It would call on all the methods in the correct, logical order. 
 
-Here are a few ideas ordered by difficulty:
+Here are a few ideas ordered by difficulty. You may choose a game no included on this list.
 - [war](https://bicyclecards.com/how-to-play/war)
 - [blackjack](https://bicyclecards.com/how-to-play/blackjack)
 - [Uno](https://service.mattel.com/instruction_sheets/42001pr.pdf)
@@ -127,7 +127,7 @@ classDiagram
 - For additionally complexity, you can include a `computer_turn()` method so it's Player v. Computer. It's up to you to come up with a smart or dumb computer algorithm. 
 
 
-It is due at the end of class on the Thursday HL class. 
+📅 **It is due at the end of class on the Thursday HL class, Dec 17.**
 
 
 ---
