@@ -64,11 +64,11 @@ classDiagram
         - __deck: Deck
         - __human: Hand
         - __computer: Hand
+        - __num_rounds: int
         + \_\_init__()
         + deal_cards() None
         + computer_turn() None
         + check_bust(Hand) bool
-        + determine_winner() None
         + play() None
 
     }  
@@ -108,9 +108,9 @@ classDiagram
         - __deck: Deck
         - __human: Hand
         - __computer: Hand
+        - __num_rounds: int
         + \_\_init__()
         + deal_cards() None
-        + computer_turn() None
         + check_bust(Hand) bool
         + determine_winner() None
         + play() None
@@ -124,6 +124,8 @@ classDiagram
 ```
 
 💻 **Construct code for your game in `game.py`. The `Card`, `Hand`, and `Deck` have all been provided for you.** 
+- For additionally complexity, you can include a `computer_turn()` method so it's Player v. Computer. It's up to you to come up with a smart or dumb computer algorithm. 
+
 
 It is due at the end of class on the Thursday HL class. 
 
