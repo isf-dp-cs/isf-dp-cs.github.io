@@ -202,8 +202,8 @@ class BankAccount:
 To use static attribute/methods:
 ```python
 # using a static variable
-BankAccount.__interest_rate = 0.05
-print(BankAccount.__interest_rate)
+BankAccount.interest_rate = 0.05
+print(BankAccount.interest_rate)
 ```
 
 ## Construct
