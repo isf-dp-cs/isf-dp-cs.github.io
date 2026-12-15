@@ -74,7 +74,7 @@ classDiagram
     }  
 
         Card --o Hand 
-        Card --o Deck 
+        Card --* Deck 
         Deck --* Blackjack
         Hand --* Blackjack 
    
