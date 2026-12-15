@@ -159,7 +159,7 @@ c1 > c2     # calls __gt__()
 
 # [3] Deck
 
-Here is the UML diagram for the `Deck` class.
+Here is the UML diagram for the `Deck` class. This is an composition relationship because a `Deck` is composed of many `Card` objects.
 
 {{< mermaid >}}
 classDiagram

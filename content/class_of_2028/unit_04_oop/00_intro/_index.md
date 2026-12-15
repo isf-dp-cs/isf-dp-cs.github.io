@@ -194,13 +194,16 @@ To define a static attribute, it goes above the constructor.
 class BankAccount:
     # Class (static) attribute shared by all instances
     interest_rate = 0.05
+
+    def __init__(self):
+        self.interest = BankAccount.interest_rate * 2      
 ```
 
 To use static attribute/methods:
 ```python
 # using a static variable
-BankAccount.__interest_rate = 0.05
-print(BankAccount.__interest_rate)
+BankAccount.interest_rate = 0.05
+print(BankAccount.interest_rate)
 ```
 
 ## Construct
